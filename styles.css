@@ -1,3 +1,7 @@
+/* Fonts self-hosted */
+@font-face{font-family:'Bodoni Moda';font-style:normal;font-display:swap;font-weight:400 900;src:url(/fonts/bodoni-moda-latin-opsz-normal.woff2) format('woff2')}
+@font-face{font-family:'Bodoni Moda';font-style:italic;font-display:swap;font-weight:400 900;src:url(/fonts/bodoni-moda-latin-opsz-italic.woff2) format('woff2')}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-display:swap;font-weight:400 700;src:url(/fonts/instrument-sans-latin-wght-normal.woff2) format('woff2')}
 /* VELOCE heritage — v1
    Palette: racing green, olive (from the original draft), sage paper, bone, ink, start-number red.
    Type: Bodoni Moda (Parma, Italian didone) for display; Instrument Sans for text. */
@@ -262,7 +266,7 @@ figcaption { font-family: var(--serif); font-style: italic; font-size: .9375rem;
 .dates td:first-child { font-family: var(--serif); font-size: 1.0625rem; width: 4.5em; }
 .dates td:last-child { white-space: nowrap; }
 .dates .is-open { color: var(--forest); font-weight: 600; }
-.dates .is-closed td { color: #8A938C; text-decoration: line-through; text-decoration-thickness: 1px; }
+.dates .is-closed td { color: #626B64; text-decoration: line-through; text-decoration-thickness: 1px; }
 .dates .is-highlight td { background: rgba(168,48,42,.06); }
 .dates .is-highlight .is-open { color: var(--signal); }
 .event .btn { margin-top: auto; align-self: flex-start; }
@@ -398,3 +402,4 @@ figcaption { font-family: var(--serif); font-style: italic; font-size: .9375rem;
 .brand-footer { margin: 0 0 14px; }
 .brand-footer .brand-logo { width: 192px; }
 @media (max-width: 600px) { .site-header .brand-logo { width: 124px; } }
+picture { display: block; }
